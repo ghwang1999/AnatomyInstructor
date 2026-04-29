@@ -1,0 +1,45 @@
+llm:
+  # 【需配置】
+  base_url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+  api_key: "sk-xxx"
+  chat_model: qwen3.6-flash
+
+models:
+  rerank: "qwen3-vl-rerank"
+  embedding: "text-embedding-v4"
+
+paths:
+  # 【需配置】
+  root_dir: windows_path\Anatomy_Instructor\cases_root\sample_anatomy_case
+  case_file_name: case.md
+  corpus_subdir: corpus
+  bm25_index_subdir: indexes/bm25
+  vector_index_subdir: indexes/vector
+
+retrieval:
+  bm25_top_k: 6
+  vector_top_k: 6
+
+chunking:
+  chunk_size: 500
+  chunk_overlap: 80
+
+teaching:
+  max_turns_per_node: 2
+  score_similarity_threshold: 0.80
+
+ui:
+  default_case_id: "sample_anatomy_case"
+  default_chat_model: qwen3.6-flash
+  chat_model_options:
+    - qwen3.6-flash
+    - qwen3.6-plus
+
+# 文档转换工具配置（scripts/convert_documents.py）
+conversion:
+  # 【需配置】
+  default_directory: windows_path\Anatomy_Instructor\cases_root\sample_anatomy_case    # 默认扫描目录，留空则必须命令行指定
+  recursive: false           # 递归扫描子目录
+  force: false               # 强制覆盖已存在的 Markdown 文件
+  dry_run: false             # 试运行模式（不实际转换）
+  verbose: false             # 详细日志输出

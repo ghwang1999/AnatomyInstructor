@@ -1,0 +1,9 @@
+*.log
+__pycache__/
+*.pkl
+*.cache
+CLAUDE.md
+.claude
+.cursor
+logs/
+dev-notes/
