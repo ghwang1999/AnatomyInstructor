@@ -1,7 +1,7 @@
 llm:
   # 【需配置】
   base_url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
-  api_key: "sk-xxx"
+  api_key: "sk-0da9f9be469c465ba44de4f3d564baba"
   chat_model: qwen3.6-flash
 
 models:
@@ -10,7 +10,7 @@ models:
 
 paths:
   # 【需配置】
-  root_dir: windows_path\Anatomy_Instructor\cases_root\sample_anatomy_case
+  root_dir: D:\GitHub\2025projects\others\2604271AI_Anatomy_Instructor\cases_root\sample_anatomy_case
   case_file_name: case.md
   corpus_subdir: corpus
   bm25_index_subdir: indexes/bm25
@@ -38,7 +38,7 @@ ui:
 # 文档转换工具配置（scripts/convert_documents.py）
 conversion:
   # 【需配置】
-  default_directory: windows_path\Anatomy_Instructor\cases_root\sample_anatomy_case    # 默认扫描目录，留空则必须命令行指定
+  default_directory: D:\GitHub\2025projects\others\2604271AI_Anatomy_Instructor\cases_root\sample_anatomy_case    # 默认扫描目录，留空则必须命令行指定
   recursive: false           # 递归扫描子目录
   force: false               # 强制覆盖已存在的 Markdown 文件
   dry_run: false             # 试运行模式（不实际转换）
